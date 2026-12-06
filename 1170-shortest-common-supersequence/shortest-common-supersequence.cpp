@@ -34,20 +34,19 @@ public:
                 
             }
         }
-        if(j>0){
+        
             while(j>0){
                 s+=str2[j-1];
                 j--;
             }
-        }
-        else if(i>0){
-           
+    
+        
             while(i>0){
                 s+=str1[i-1];
                 i--;
             }
 
-        }
+        
         
         reverse(s.begin(),s.end());
         return s;
