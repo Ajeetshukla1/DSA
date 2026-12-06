@@ -12,9 +12,9 @@ int lcs(string &text1,string &text2,int ind1,int ind2,vector<vector<int>>&dp){
         string r=s;
         reverse(s.begin(),s.end());
         vector<vector<int>>dp(n,vector<int>(n,-1));
-        int ans= lcs(s,r,n-1,n-1,dp);
-        
-        return n-ans;
+        int minDeletion= lcs(s,r,n-1,n-1,dp);
+        int minInsertion;
+        return minInsertion=n-minDeletion;
 
         
     }
