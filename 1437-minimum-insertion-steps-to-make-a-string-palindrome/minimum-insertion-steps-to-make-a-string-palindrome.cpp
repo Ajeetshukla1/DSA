@@ -12,9 +12,10 @@ int lcs(string &text1,string &text2,int ind1,int ind2,vector<vector<int>>&dp){
         string r=s;
         reverse(s.begin(),s.end());
         vector<vector<int>>dp(n,vector<int>(n,-1));
-        int minDeletion= lcs(s,r,n-1,n-1,dp);
-        int minInsertion;
-        return minInsertion=n-minDeletion;
+        int ans= lcs(s,r,n-1,n-1,dp); //of palindrome after min deletion of elements in string 
+        // we need to insert as same element that is required to delete to make a string palindrome
+       
+        return n-ans;// minInsertion will be same as 
 
         
     }
